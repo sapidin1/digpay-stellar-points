@@ -1,0 +1,33 @@
+{
+  "network": "stellar-testnet",
+  "horizon": "https://horizon-testnet.stellar.org",
+  "asset": {
+    "code": "DGPT",
+    "issuer": "GBUDSX2XMMEF5PYKL2IMHTX4PZNJ2E4RLCEBPN5ZGBUYRT6TKWFLICCY",
+    "fixed_supply": "10000"
+  },
+  "accounts": {
+    "issuer": "GBUDSX2XMMEF5PYKL2IMHTX4PZNJ2E4RLCEBPN5ZGBUYRT6TKWFLICCY",
+    "treasury": "GCV4ENYIGW65TB4AZRSP4UFTZXHVP27X2ZB4WC5T2UPR3NKY5Q55RPFY",
+    "user": "GCL67ZBLODNZR4AARXH7US7H6OR5X7PR2TS35HPJXYQCCG7PJG4GVBXR",
+    "merchant": "GB2QIAYYDDJAPTRUPZF7TOQQCEWLMYNACFTQ4S5PT3WWASWYCTDG7PFQ"
+  },
+  "transactions": {
+    "trustline_treasury": "ead3df203e030d677d6929834d53168f47e64142ad2f459909c133fb7e837b29",
+    "trustline_user": "16cea36247d3a2793f65cdd2852d1d194562b364984deaf82197d08156d7c9ee",
+    "trustline_merchant": "94426008ff6daabec1f50b7aa02e7724b223c65a9184181de5e1afbb5578e00b",
+    "mint_to_treasury": "4813167472e4aefeeba2803195b1fd041ec536b9a754fce008f4dfb9b5314129",
+    "lock_issuer": "0d4ec464aa41be331c25871067dda9ada6cacedbd0efe57123aee095967e4ae8",
+    "award_session": "03dd584d63a1abcdd07618f82ae541303859d9b14f27f6361c0558e6b9d224e2",
+    "award_referral": "4696a596cb3195c1d457c73658bc2e8b33d9f49fcd6cf3cbc1bc6fe19646128a",
+    "redeem_merchant": "4b0bfa95ccee77842b28e163fea4490d28d8c1519f3b83b9f908b8a8476ac7ba"
+  },
+  "balances_dgpt": {
+    "issuer": "0",
+    "treasury": "9915.0000000",
+    "user": "60.0000000",
+    "merchant": "25.0000000"
+  },
+  "explorer": "https://stellar.expert/explorer/testnet/tx/",
+  "note": "Testnet prototype points only. Not DIGP, no market, never sold. Secret keys were ephemeral and are not stored."
+}
